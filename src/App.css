@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Roboto:wght@400;700&display=swap');
+
+body {
+  background-color: #0d0d0d;
+  color: #e0e0e0;
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-image: url('/infyverse-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+  padding: 2rem;
+  position: relative;
+  z-index: 1;
+}
+
+.app-content {
+  max-width: 600px;
+}
+
+.header {
+  animation: fadeIn 1s ease-in-out;
+  position: relative;
+  background: rgba(1, 22, 39, 0.1);
+  backdrop-filter: brightness(0.9);
+  border-radius: 20px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  border: 1px solid rgba(0, 199, 226, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  cursor: pointer;
+}
+
+.title-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo {
+  height: 120px;
+}
+
+.title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 4.5rem;
+  color: #00c7e2;
+  margin: 0;
+  /* text-shadow: 0 0 10px #00c7e2, 0 0 20px #00c7e2; */
+  text-shadow: 0 0 5px rgba(0, 199, 226, 0.7);
+  letter-spacing: 2px;
+}
+
+.subtitle {
+  font-size: 1.5rem;
+  color: #fafafa;
+  margin: 0.5rem 0 2rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+  font-weight: 400;
+}
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+.feature {
+  background: rgba(10, 25, 47, 0.2);
+  backdrop-filter: brightness(0.9);
+  border-radius: 16px;
+  border: 1px solid rgba(0, 199, 226, 0.25);
+  padding: 1.5rem 2rem;
+  width: 100%;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  color: #e0e0e0;
+  text-align: left;
+  cursor: pointer;
+}
+
+.feature h3 {
+  color: #00c7e2;
+  margin-top: 0;
+  font-family: 'Orbitron', sans-serif;
+  text-shadow: 0 0 5px rgba(0, 199, 226, 0.7);
+  margin-bottom: 0;
+}
+
+.feature-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.github-icon {
+  color: #00c7e2;
+  font-size: 1.5rem;
+  transition: color 0.3s;
+}
+
+.github-icon:hover {
+  color: #ffffff;
+}
+
+.feature p {
+  color: #fafafa;
+  line-height: 1.6;
+}
+
+.feature:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px 0 rgba(0, 199, 226, 0.2);
+}
+
+.start-button {
+  background: #00c7e2;
+  color: #0d0d0d;
+  padding: 0.5rem 1rem;
+  border-radius: 15px;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 12px;
+  box-shadow: 0 0 15px rgba(0, 199, 226, 0.5);
+  border: none;
+}
+
+.header:hover .start-button {
+  box-shadow: 0 0 25px rgba(0, 199, 226, 0.8), 0 0 10px rgba(255, 255, 255, 0.5);
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
